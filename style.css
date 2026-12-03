@@ -1,0 +1,263 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow&family=Bebas+Neue&display=swap');
+
+
+
+
+
+:root{
+    --primary-color:#C11010;
+    --white:#FFFFFF;  
+
+    --font-heading: 'Bebas Neue', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+}
+
+
+    
+
+
+* {
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1600px;
+}
+
+body {
+
+   font-family: var(--font-body);
+    margin:0;
+    padding: 0;
+}
+
+.header{
+    position:fixed;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+    background-color: transparent;
+    padding-right: 30px;
+    top:20px;
+    left:0;
+    z-index: 10;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+header > a {
+    height: 100%;
+}
+
+.header nav > ul {
+    display: flex;
+    gap: 30px; 
+}
+
+
+
+.header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 25px;
+}
+
+.header nav a {
+    color:white;
+    text-decoration: none;
+}
+
+
+.team-dropdown {
+    position: relative;
+    display:block;
+    text-decoration: none;
+    top:100%;
+    left:0;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+}
+
+.team-dropdown:hover > .dropdown {
+    display: block;
+    background-color: black;
+     padding: 5px 25px;
+    white-space: nowrap;
+    border: solid 5px var(--primary-color);
+
+}
+
+
+
+.hero {
+    background-color: black;
+    height: 100vh;
+    display:flex;
+    position:relative;
+}
+
+
+   .hero-left {
+    width: 50%;
+    flex-shrink: 0;
+    background-color: var(--primary-color);
+    clip-path: polygon(0 0, 100% 0, 75% 100%, 0 100%);
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:flex-start;
+    padding-left:50px;
+    box-sizing: border-box;
+}
+
+
+.hero-right {
+    width: 62.5%;
+    flex-shrink: 0;
+    margin-left: -12.5%;
+    background-color: black;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-left h1{
+    font-size: 15vw;
+    color:white;
+    margin-top:0;
+}
+
+
+.hero-navigation {
+   position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    z-index: 2;
+    font-size: 50px;
+}
+
+.hero-navigation a{
+    background-color: rgb(44, 44, 44);
+    display: block;
+    color: white;
+    padding:30px;
+    border-top: 4px solid red;
+    text-decoration: none;
+    text-align: center;
+    border-right:3px solid  gray;
+    transition: transform 0.3s ease;
+}
+
+.hero-navigation a:hover {
+    transform: translateY(-5px);
+}
+
+.hero-left h1{
+    line-height:0.8;
+    text-transform: uppercase;
+}
+
+
+.hero-left h1 span {
+    color:black;
+    display:block;
+}
+
+.hero-subtitle{
+    letter-spacing: 5px;
+    color:white;
+    font-size:25px;
+    font-weight: 600;
+    margin-bottom:15px;
+    text-transform: uppercase;
+}
+
+.hero-right img{
+    
+    height: 70vh;
+    filter: drop-shadow(0 0 40px rgba(193, 16, 16, 1));
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 767px) {
+    .hero {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    }
+
+    .hero-left{
+        width:100%;
+        padding-top: 60px;
+        clip-path: polygon(0 0, 100% 0, 100% 75%, 0 100%);
+    }
+
+    .hero-right{
+        margin-left:0;
+        width:100%;
+    }
+
+    .hero-navigation {
+    font-size: 18px;
+    }
+
+    .hero-navigation a {
+    padding: 10px;
+    }
+
+    .hero-right img{
+        width:70%;
+        height:auto;
+    }
+
+    .hero-left h1 {
+    font-size: 25vw;
+    }
+
+    .hero-subtitle{
+        letter-spacing: 3px;
+        font-size: 14px;
+    }
+
+    .hero-navigation{
+        grid-template-columns: 1fr;
+        position: static;
+    }
+}
