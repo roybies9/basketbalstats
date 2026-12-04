@@ -19,7 +19,7 @@
 
                 
         <li class= "team-dropdown">
-        <a href= "het-team.php">Het team</a>
+        <a href= "spelers.php">Het team</a>
                         <ul class= "dropdown">
                             <li><a href= "4.php">#4</a></li>
                             <li><a href= "5.php">#5</a></li>
