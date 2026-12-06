@@ -305,16 +305,80 @@ header > a {
 }
 
 
-.title {
+.container-dash {
+    display:flex;
+}
+
+.stats-sidebar {
+    width: 25%;
+    background-color: gray;
     color:white;
-    font-size: 50px;
+   
+}
+
+.dashboard {
+    width: 75%;
+    background-color:rgb(61, 60, 60);
+    color:white;
+    padding:15px;
+}
+
+.stats-sidebar a {
+    text-decoration: none;
+    color:white;
+    padding:15px;
+    font-size: 22px;
+    background-color: #252525;
+    display:block;
+    transition: background-color 0.3s ease;
+}
+
+.stats-sidebar a:hover {
+    background-color: red;
+}
+
+.stats-sidebar ul {
+    list-style: none;
+    padding:0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
 }
 
 
+.stats-cards {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.stats-card {
+    padding:20px;
+    background-color: #252525;
+    border-radius: 8px;
+    border-bottom: #C11010 4px solid;
+     display: flex;
+    flex-direction: column;
+    
+}
 
 
+.stats-card h2 {
+    font-size: 20px;
+    color:lightgray;
+}
+
+.stats-card span {
+    font-size: 50px;
+    text-decoration-style: solid;
+}
 
 
+.stats-card p {
+    font-size:16px;
+    color: var(--primary-color);
+    font-style: var(--font-body);
+}
 
 
 @media screen and (max-width: 767px) {
