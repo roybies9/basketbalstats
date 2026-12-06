@@ -8,43 +8,43 @@ include('header.php');
 
 <section class= "court">
     <div class= "shirts">
-        <a class= "shirt4">
-            <img src= "shirt4.png">
+        <a href= "#4" class= "shirt4">
+            <img  src= "shirt4.png">
         </a>
-         <a class= "shirt5">
-            <img src= "shirt5.png">
+         <a href= "#5" class= "shirt5">
+            <img  src= "shirt5.png">
         </a>
-         <a class= "shirt6">
-            <img src= "shirt6.png">
+         <a href= "#6" class= "shirt6">
+            <img  src= "shirt6.png">
         </a>
-         <a class= "shirt7">
-            <img src= "shirt7.png">
+         <a href= "#7" class= "shirt7">
+            <img  src= "shirt7.png">
         </a>
-         <a class= "shirt8">
-            <img src= "shirt8.png">
+         <a href= "#8" class= "shirt8">
+            <img  src= "shirt8.png">
         </a>
-         <a class= "shirt9">
-            <img src= "shirt9.png">
+         <a href="#9" class= "shirt9">
+            <img   src= "shirt9.png">
         </a>
     </div>
     <div class= "shirts">
-        <a class= "shirt10">
-            <img src= "shirt10.png">
+        <a href= "#10" class= "shirt10">
+            <img  src= "shirt10.png">
         </a>
-         <a class= "shirt11">
-            <img src= "shirt11.png">
+         <a href= "#11" class= "shirt11">
+            <img  src= "shirt11.png">
         </a>
-         <a class= "shirt12">
-            <img src= "shirt12.png">
+         <a href= "#12" class= "shirt12">
+            <img  src= "shirt12.png">
         </a>
-         <a class= "shirt13">
-            <img src= "shirt13.png">
+         <a href= "#13" class= "shirt13">
+            <img  src= "shirt13.png">
         </a>
-         <a class= "shirt14">
-            <img src= "shirt14.png">
+         <a href= "#14" class= "shirt14">
+            <img  src= "shirt14.png">
         </a>
-         <a class= "shirt15">
-            <img src= "shirt15.png">
+         <a href= "#15" class= "shirt15">
+            <img  src= "shirt15.png">
         </a>
     </div>
 
@@ -52,3 +52,376 @@ include('header.php');
 
 
 </section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "4">
+            <img class= "shirt-links" src= "shirt4.png">
+            <div class= "speler-info">
+                <h1>#4 Cas</h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+        <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "5">
+            <img class= "shirt-links" src= "shirt5.png">
+            <div class= "speler-info">
+                <h1>#5 Bas</h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+        <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "6">
+            <img class= "shirt-links" src= "shirt6.png">
+            <div class= "speler-info">
+                <h1>#6 Luuk</h1>
+                <h2>Giants U19 <span>Forward</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+          <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "7">
+            <img class= "shirt-links" src= "shirt7.png">
+            <div class= "speler-info">
+                <h1>#7 Casper</h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+          <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "8">
+            <img class= "shirt-links" src= "shirt8.png">
+            <div class= "speler-info">
+                <h1>#8 Tom</h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+         <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "9">
+            <img class= "shirt-links" src= "shirt9.png">
+            <div class= "speler-info">
+                <h1>#9 Wink</h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+         <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "10">
+            <img class= "shirt-links" src= "shirt10.png">
+            <div class= "speler-info">
+                <h1>#10 Rick</h1>
+                <h2>Giants U19 <span>Forward</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+          <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "11">
+            <img class= "shirt-links" src= "shirt11.png">
+            <div class= "speler-info">
+                <h1>#11 Bram</h1>
+                <h2>Giants U19 <span>Center</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+         <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "12">
+            <img class= "shirt-links" src= "shirt12.png">
+            <div class= "speler-info">
+                <h1>#12 Lenni</h1>
+                <h2>Giants U19 <span>Forward</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+          <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "13">
+            <img class= "shirt-links" src= "shirt13.png">
+            <div class= "speler-info">
+                <h1>#13 Thijs</h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+         <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "14">
+            <img class= "shirt-links" src= "shirt14.png">
+            <div class= "speler-info">
+                <h1>#14 </h1>
+                <h2>Giants U19 <span>Guard</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+          <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class= "speler-container container">
+        <div class= "speler4 container" id= "15">
+            <img class= "shirt-links" src= "shirt15.png">
+            <div class= "speler-info">
+                <h1>#15 Jake</h1>
+                <h2>Giants U19 <span>Forward</span></h2>
+                <p>Seizoen 2026/2027</p>
+            </div>
+        </div>
+         <div class= "stats4">
+            <div class= "stat">
+                <h2>PPG</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>Rebounds</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">    
+                <h2>assists</h2>
+                 <span>0.0</span>
+            </div>
+            <div class= "stat">
+                <h2>FG%</h2>
+                 <span>0.0</span>
+            </div>
+        </div>
+    </div>
+</section>
+
