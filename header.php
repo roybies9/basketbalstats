@@ -9,8 +9,11 @@
 
 <body>
 <div class= "header" >
-
-
+    <div class= "logo">
+        <a href= "index.php">
+        Giants
+        </a>
+    </div>
 <nav>
     <ul>
         <li><a href= "wedstrijden.php">Wedstrijden</a></li>
