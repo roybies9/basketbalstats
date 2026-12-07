@@ -14,12 +14,21 @@ include('header.php');
 
 <section class= "container-dash container">
     <div class= "stats-sidebar">
-        <ul>            
-            <li><a href= "#overzicht">Overzicht</a></li>
-            <li><a href= "#teamstats">Teamstatistieken</a></li>
-            <li><a href= "#spelers">Spelers</a></li>
-            <li><a href= "#wedstrijden">Wedstrijden</a></li>
-            <li><a href= "#shot-chart">shot chart</a></li>
+        <ul>
+            <li><a href="stats.php">Teamoverzicht</a></li>         
+            <li><a href= "stats.php?speler=4"><span>#4</span> Cas</a></li>
+            <li><a href= "stats.php?speler=5"><span>#5</span> Bas</a></li>
+            <li><a href= "stats.php?speler=6"><span>#6</span> Luuk</a></li>
+            <li><a href= "stats.php?speler=7"><span>#7</span> Casper</a></li>
+            <li><a href= "stats.php?speler=8"><span>#8</span> Tom</a></li>
+            <li><a href= "stats.php?speler=9"><span>#9</span> Wink</a></li>
+            <li><a href= "stats.php?speler=10"><span>#10</span> Rick</a></li>
+            <li><a href= "stats.php?speler=11"><span>#11</span> Bram</a></li>
+            <li><a href= "stats.php?speler=12"><span>#12</span> Lenni</a></li>
+            <li><a href= "stats.php?speler=13"><span>#13</span> Thijs</a></li>
+            <li><a href= "stats.php?speler=14"> <span>#14</span> bankspeler</a></li>
+            <li><a href= "stats.php?speler=15"><span>#15</span> Jake</a></li>
+
         </ul>
     </div>
     <div class= "dashboard">
@@ -57,5 +66,14 @@ include('header.php');
                 <p>FG%</p>
             </div>
         </div>
+        <div class="chart-container">
+            <h2>Punten per wedstrijd</h2>
+            <canvas id="pointsChart"></canvas>
+        </div>
     </div>
 </section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="stats.js"></script>

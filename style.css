@@ -363,6 +363,11 @@ header > a {
 }
 
 
+.stats-sidebar a span {
+    color:red;
+}
+
+
 .stats-card h2 {
     font-size: 20px;
     color:lightgray;
@@ -379,6 +384,17 @@ header > a {
     color: var(--primary-color);
     font-style: var(--font-body);
 }
+
+.charts-container{
+    background-color:#252525;
+    padding:20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+
+
+
 
 
 @media screen and (max-width: 767px) {
