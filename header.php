@@ -16,7 +16,7 @@
     </div>
 <nav>
     <ul>
-        <li><a href= "wedstrijden.php">Wedstrijden</a></li>
+        <li><a href= "seizoenen.php">Wedstrijden</a></li>
             
         <li><a href= "stats.php">Statistieken</a></li>
 

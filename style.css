@@ -230,7 +230,7 @@ header > a {
 
 
 .court{
-    background-image:url("basketcourt.png");
+    background-image:url("img/basketcourt.png");
     background-size: contain;
     background-repeat: no-repeat;   
      width: 100%;

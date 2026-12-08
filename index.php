@@ -16,7 +16,7 @@ include('header.php');
     </div>
 
     <div class= "hero-right">
-        <img src= "img1.png">
+        <img src= "img/img1.png">
 
     </div>
 
